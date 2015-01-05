@@ -1,0 +1,1 @@
+Gruppo: Daniele Genta, Davide Massimino, Samuele Levrone e Mite Nikolov
